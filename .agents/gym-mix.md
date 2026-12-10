@@ -82,7 +82,7 @@ Make every song except the wildcards a fusion of two taste songs:
 Make the wildcards from the mix's Wildcards section. The BPM, style, and
 arrangement rules below do not apply to them.
 
-If the mix has vocals, pick which calls get them at random.
+If only some of the mix's calls get vocals, pick which ones at random.
 
 Shuffle all the songs, so similar genres and tempos are not back to back. The
 wildcards can go anywhere.
@@ -159,7 +159,7 @@ Keep it short:
 
 - Playlist link, genres, number of songs, total minutes
 - The two taste songs each song fused
-- Which songs have vocals, if the mix has any
+- Which songs have vocals, if only some do
 - Each new instrument and its song, if the mix has any (not checked by ear)
 - The titles of the wildcards, with their genres
 - Credits spent and credits left

@@ -10,7 +10,7 @@ instructions and does the work through the Suno MCP.
 | Mix | Say | Songs |
 |---|---|---|
 | [High energy](.agents/skills/high-energy-gym-mix/SKILL.md) | make my high energy gym mix | All genres, all instrumental |
-| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | All rock, half with vocals, fast or slow |
+| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | All rock, all with vocals, fast or slow |
 
 Each mix learns your taste from one Suno playlist, `High Energy Gym` or `Rock Gym`,
 and never changes it.
