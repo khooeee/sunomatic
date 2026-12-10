@@ -27,9 +27,9 @@ Edit these to change every mix.
 | Calls per mix | 10 (each gives 2 songs, so 20 in the playlist) |
 | Wildcards | 2 of the 10 calls |
 | New instrument | 3 of the 8 fused calls |
-| Playlist name | `Gym YYYY-MM-DD` (local date) |
-| Workspace for songs used in mixes | `Gym` |
-| Taste playlist (read only) | `Gym` (exact name, not the dated ones) |
+| Playlist name | `High Energy Gym YYYY-MM-DD` (local date) |
+| Workspace for songs used in mixes | `High Energy Gym` |
+| Taste playlist (read only) | `High Energy Gym` (exact name, not the dated ones) |
 | Model | `v6` |
 | Max Mode | On for every song (`max_mode: true`) |
 | Target length | 210 seconds (3:30) per song. Longer `v6` songs turn garbled |
@@ -59,8 +59,8 @@ only avoid the vocal ones: the first five. Edit freely, one per line.
    - It has songs: report it and stop.
    - It is empty: carry on, and reuse it in step 6.
 3. Read `credits_remaining` with `account-usage`. Stop if it is below the minimum.
-4. Find the `Gym` workspace with `workspaces-list` (exact name). Create it if missing.
-5. List songs in `Gym` created today. `created_at` is UTC, so convert it first.
+4. Find the `High Energy Gym` workspace with `workspaces-list` (exact name). Create it if missing.
+5. List songs in `High Energy Gym` created today. `created_at` is UTC, so convert it first.
    If there are any, an earlier run stopped partway: keep them and make only the
    missing calls, in genres not already used today. Two songs with the same
    `created_at` came from the same call. Songs in genres outside the taste
@@ -78,8 +78,9 @@ likes, other playlists, or the rest of the library.
 3. From each song's `metadata.style`, note its genre, BPM, instruments, textures,
    and arrangement moves.
 
-Also read the most recent `Gym YYYY-MM-DD` playlists, up to 3, only to see which
-genres were used and which styles not to repeat.
+Also read the most recent `High Energy Gym YYYY-MM-DD` playlists (older ones are
+named `Gym YYYY-MM-DD`), up to 3, only to see which genres were used
+and which styles not to repeat.
 
 ### 3. Pick a genre and write a style for each song
 
@@ -138,8 +139,8 @@ Call `audio-create` once per call, one at a time and in the shuffled order, with
   wildcards, only the vocal entries
 - `model`, `max_mode`, `controls`, and `duration` from Settings
 - `duration_strict: false`, so songs end naturally instead of cutting off
-- `workspace_id`: the `Gym` workspace
-- `idempotency_key`: `gym-YYYY-MM-DD-song-N`
+- `workspace_id`: the `High Energy Gym` workspace
+- `idempotency_key`: `high-energy-gym-YYYY-MM-DD-song-N`
 
 Do not wait for a song to finish before making the next call.
 
@@ -164,7 +165,7 @@ and the report says so. `instrumental: true` keeps vocals out of every take.
    each call in call order (part 2), with one `playlists-add-clips` call. Use new
    songs only. Check `failed`, and retry those once. If one take of a call failed,
    the other take fills its part 1 slot.
-3. Move every song into the `Gym` workspace with `workspaces-update-clips`. Check
+3. Move every song into the `High Energy Gym` workspace with `workspaces-update-clips`. Check
    `skipped`.
 4. Rename the two takes of each call so each title is unique: part 1 gets
    `<title> 1` and part 2 gets `<title> 2`, with `audio-edit`. Check that each title

@@ -8,7 +8,7 @@ instructions and does the work through the Suno MCP.
 
 ## What you get
 
-Each run makes one private playlist named `Gym YYYY-MM-DD`:
+Each run makes one private playlist named `High Energy Gym YYYY-MM-DD`:
 
 - 20 new instrumental songs, aimed at 3:30 each, so about 70 minutes
 - 16 songs in 8 styles that each fuse two of your songs' styles, such as surf rock with big beat
@@ -17,13 +17,13 @@ Each run makes one private playlist named `Gym YYYY-MM-DD`:
 - No genre used twice
 - High energy throughout, in shuffled order
 
-Your taste comes from one place: the songs in your Suno playlist named `Gym`.
+Your taste comes from one place: the songs in your Suno playlist named `High Energy Gym`.
 
 ## Requirements
 
 - A Suno plan that includes the `v6` model, Max Mode, and advanced controls
 - The Suno MCP, signed in to your Suno account
-- A Suno playlist named exactly `Gym`, with songs you like working out to
+- A Suno playlist named exactly `High Energy Gym`, with songs you like working out to
 
 ## Use
 
@@ -35,7 +35,7 @@ Running it twice in one day won't make a second playlist.
 
 ## How it works
 
-1. Reads your `Gym` playlist to learn what you like.
+1. Reads your `High Energy Gym` playlist to learn what you like.
 2. Pairs up songs from it in different genres and fuses each pair into a new
    style, for 8 styles, avoiding repeats from recent mixes.
    Makes up 2 wildcard styles: still high energy with no vocals, but outside your taste.
@@ -44,7 +44,7 @@ Running it twice in one day won't make a second playlist.
    both. Nothing is checked by ear.
 4. Builds the playlist: the first song of every call, then the second song of every call. Tells you which songs are the wildcards.
 
-All of its songs go in a `Gym` workspace. It never changes your `Gym` playlist.
+All of its songs go in a `High Energy Gym` workspace. It never changes your `High Energy Gym` playlist.
 
 ## Cost
 
@@ -61,6 +61,6 @@ doesn't listen to songs, so it can't check for it.
 
 | To change | Edit |
 |---|---|
-| What future mixes sound like | Your `Gym` playlist on Suno |
+| What future mixes sound like | Your `High Energy Gym` playlist on Suno |
 | Sounds to avoid (wildcards only follow the vocal ones) | Avoid list in [SKILL.md](.agents/skills/high-energy-gym-mix/SKILL.md) |
 | Number of calls, wildcards, new instruments, length, model, Max Mode, names, and minimum credits | Settings in [SKILL.md](.agents/skills/high-energy-gym-mix/SKILL.md) |
