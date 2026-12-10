@@ -1,7 +1,8 @@
 # Gym mix steps
 
 Every gym mix skill follows these steps. The skill's own `SKILL.md` gives that
-mix's settings, genres, wildcards, and Avoid list.
+mix's settings, genres, wildcards, and Avoid list. Where it differs from these
+steps, the skill wins.
 
 Make one private Suno playlist for today's workout, using the Suno MCP tools.
 
@@ -158,7 +159,7 @@ all unverified, and the report says so.
 Keep it short:
 
 - Playlist link, genres, number of songs, total minutes
-- The two taste songs each song fused
+- What each song fused
 - Which songs have vocals, if only some do
 - Each new instrument and its song, if the mix has any (not checked by ear)
 - The titles of the wildcards, with their genres

@@ -10,7 +10,7 @@ instructions and does the work through the Suno MCP.
 | Mix | Say | Songs |
 |---|---|---|
 | [High energy](.agents/skills/high-energy-gym-mix/SKILL.md) | make my high energy gym mix | All genres, all instrumental |
-| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | All rock, all with vocals, fast or slow |
+| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | 1960s British-style rock, all with vocals, slower and rough around the edges |
 
 Each mix learns your taste from one Suno playlist, `High Energy Gym` or `Rock Gym`,
 and never changes it.
@@ -21,12 +21,15 @@ Each run makes one private playlist named after the mix and the date, such as
 `Rock Gym YYYY-MM-DD`:
 
 - 20 new songs, aimed at 3:30 each, so about 70 minutes
-- 16 songs in 8 styles that each fuse two of your songs' styles, such as surf rock with big beat
+- 16 songs in 8 styles, each a fusion
 - 4 songs in 2 wildcard styles you wouldn't expect
 - Shuffled order
 
-In the high energy mix, every song is fast, no genre is used twice, and 6 songs in 3
-styles feature an instrument that's new to you, such as hurdy-gurdy.
+In the high energy mix, each fusion is of two of your songs, such as surf rock with big
+beat. Every song is fast, no genre is used twice, and 6 songs in 3 styles feature an
+instrument that's new to you, such as hurdy-gurdy.
+
+In the rock mix, each fusion is of a 1960s style with one of your songs.
 
 ## Requirements
 
@@ -43,8 +46,8 @@ twice in one day won't make a second playlist.
 ## How it works
 
 1. Reads the mix's taste playlist to learn what you like.
-2. Pairs up songs from it and fuses each pair into a new style, for 8 styles,
-   avoiding repeats from recent mixes. Makes up 2 wildcard styles.
+2. Fuses them into 8 new styles, avoiding repeats from recent mixes. Makes up 2
+   wildcard styles.
 3. Writes lyrics for the songs with vocals.
 4. Generates the songs. Suno returns 2 similar songs per call, and the skill keeps
    both. Nothing is checked by ear.
@@ -69,5 +72,5 @@ don't listen to songs, so they can't check for it.
 | To change | Edit |
 |---|---|
 | What a mix sounds like | Its taste playlist on Suno |
-| A mix's sounds to avoid, genres, wildcards, vocals, or names | That mix's `SKILL.md` |
+| A mix's sounds to avoid, genres, lyrics, wildcards, BPM, vocals, or names | That mix's `SKILL.md` |
 | Every mix: steps, number of calls and wildcards, length, model, Max Mode, or minimum credits | [gym-mix.md](.agents/gym-mix.md) |
