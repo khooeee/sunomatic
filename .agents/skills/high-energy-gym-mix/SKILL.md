@@ -23,6 +23,7 @@ Edit these to change this mix. The settings every mix shares are in `.agents/gym
 | Workspace | `High Energy Gym` |
 | Idempotency key | `high-energy-gym-YYYY-MM-DD-song-N` |
 | Vocals | None. Every song is instrumental |
+| Slow songs | Not allowed |
 | New instrument | 3 of the 8 fused calls |
 
 ## Genres

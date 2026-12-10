@@ -1,6 +1,6 @@
 # sunomatic
 
-Makes fresh high-energy gym playlists on [Suno](https://suno.com).
+Makes fresh gym playlists on [Suno](https://suno.com).
 
 It's a set of agent skills, not an app. An agent such as Claude Code follows the
 instructions and does the work through the Suno MCP.
@@ -10,7 +10,7 @@ instructions and does the work through the Suno MCP.
 | Mix | Say | Songs |
 |---|---|---|
 | [High energy](.agents/skills/high-energy-gym-mix/SKILL.md) | make my high energy gym mix | All genres, all instrumental |
-| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | All rock, half with vocals |
+| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | All rock, half with vocals, fast or slow |
 
 Each mix learns your taste from one Suno playlist, `High Energy Gym` or `Rock Gym`,
 and never changes it.
@@ -23,10 +23,10 @@ Each run makes one private playlist named after the mix and the date, such as
 - 20 new songs, aimed at 3:30 each, so about 70 minutes
 - 16 songs in 8 styles that each fuse two of your songs' styles, such as surf rock with big beat
 - 4 songs in 2 wildcard styles you wouldn't expect
-- High energy throughout, in shuffled order
+- Shuffled order
 
-In the high energy mix, no genre is used twice, and 6 songs in 3 styles feature an
-instrument that's new to you, such as hurdy-gurdy.
+In the high energy mix, every song is fast, no genre is used twice, and 6 songs in 3
+styles feature an instrument that's new to you, such as hurdy-gurdy.
 
 ## Requirements
 

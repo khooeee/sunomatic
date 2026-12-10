@@ -1,8 +1,8 @@
 ---
 name: rock-gym-mix
 description: >-
-  Makes today's rock gym mix on Suno: 20 new high-energy rock songs, half with
-  vocals, in a private dated playlist. Spends Suno credits. Use only when the user
+  Makes today's rock gym mix on Suno: 20 new rock songs, half with vocals,
+  in a private dated playlist. Spends Suno credits. Use only when the user
   asks for their rock gym mix, or invokes rock-gym-mix. Not for a plain "gym mix"
   or any other kind, such as a high energy gym mix.
 ---
@@ -23,6 +23,7 @@ Edit these to change this mix. The settings every mix shares are in `.agents/gym
 | Workspace | `Rock Gym` |
 | Idempotency key | `rock-gym-YYYY-MM-DD-song-N` |
 | Vocals | 5 of the 10 calls |
+| Slow songs | Allowed |
 
 ## Genres
 
@@ -42,18 +43,16 @@ creative:
 - Guitars and live drums still drive it. The other half must be a style that is not
   in the taste playlist. Make the two wildcards very different from each other.
 - Do not repeat a wildcard from the recent mixes.
-- They must have enough energy for a workout. Vocals are fine.
+- Vocals and slow songs are fine.
 
 ## Avoid list
 
 Sounds to keep out of every song, sent to Suno as the negative style. Wildcards
-only avoid the first four. Edit freely, one per line.
+only avoid the first three. Edit freely, one per line.
 
-- slow ballad
 - long intro
 - long breakdown
 - fade-out
-- acoustic folk
 - ambient
 - lo-fi
 - trap

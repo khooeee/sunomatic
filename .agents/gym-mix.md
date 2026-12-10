@@ -67,7 +67,8 @@ genres were used and which styles not to repeat.
 
 ### 3. Pick a genre and write a style for each song
 
-Every song is high energy. There is no warm-up, cool-down, or set order.
+Every song is high energy, unless the mix allows slow songs. There is no warm-up,
+cool-down, or set order.
 
 Make every song except the wildcards a fusion of two taste songs:
 
@@ -75,7 +76,8 @@ Make every song except the wildcards a fusion of two taste songs:
   moves from the other.
 - Follow the mix's Genres section for which songs to pair. Otherwise choose at
   random, leaning towards genres common in the taste playlist.
-- Skip a slow genre, or use its instruments at a faster tempo.
+- If the mix does not allow slow songs, skip a slow genre, or use its instruments
+  at a faster tempo.
 
 Make the wildcards from the mix's Wildcards section. The BPM, style, and
 arrangement rules below do not apply to them.
@@ -86,7 +88,8 @@ Shuffle all the songs, so similar genres and tempos are not back to back. The
 wildcards can go anywhere.
 
 Pick a BPM that suits the fusion, between the two songs' BPMs where possible and
-never below 110. Take sounds and moves, not melodies, so neither song is copied.
+never below 110 unless the mix allows slow songs. Take sounds and moves, not
+melodies, so neither song is copied.
 Write each style in 300–600 characters, in this order:
 
 1. The fused genre, exact BPM, and "instrumental" or the voice and its delivery
@@ -95,8 +98,8 @@ Write each style in 300–600 characters, in this order:
    rhythm, or key), a bigger second peak, ending
 4. The mix: low end, width, grit
 
-Get to full energy within 20 seconds. No long breakdowns. Give every song a
-different lead instrument or riff style and a short, original title.
+Get to full energy within 20 seconds, except in a slow song. No long breakdowns.
+Give every song a different lead instrument or riff style and a short, original title.
 
 ### 4. Write lyrics
 
