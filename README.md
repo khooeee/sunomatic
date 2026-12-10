@@ -29,7 +29,7 @@ Your taste comes from one place: the songs in your Suno playlist named `Gym`.
 
 Start an agent session in this repo and say:
 
-> make my gym mix
+> make my high energy gym mix
 
 Running it twice in one day won't make a second playlist.
 

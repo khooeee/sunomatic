@@ -1,9 +1,10 @@
 ---
 name: high-energy-gym-mix
 description: >-
-  Makes today's gym playlist on Suno: 20 new high-energy instrumental songs in mixed
+  Makes today's high energy gym mix on Suno: 20 new instrumental songs in mixed
   genres, in a private dated playlist. Spends Suno credits. Use only when the user
-  asks to make their gym mix or gym playlist, or invokes high-energy-gym-mix.
+  asks for their high energy gym mix, or invokes high-energy-gym-mix. Not for a
+  plain "gym mix" or any other kind, such as a rock gym mix.
 ---
 
 # High Energy Gym Mix
