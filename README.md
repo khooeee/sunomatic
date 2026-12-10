@@ -1,50 +1,57 @@
 # sunomatic
 
-Makes a fresh high-energy instrumental gym playlist on [Suno](https://suno.com)
-every day.
+Makes fresh high-energy gym playlists on [Suno](https://suno.com).
 
-It's an agent skill, not an app. An agent such as Claude Code follows the
+It's a set of agent skills, not an app. An agent such as Claude Code follows the
 instructions and does the work through the Suno MCP.
+
+## The mixes
+
+| Mix | Say | Songs |
+|---|---|---|
+| [High energy](.agents/skills/high-energy-gym-mix/SKILL.md) | make my high energy gym mix | All genres, all instrumental |
+| [Rock](.agents/skills/rock-gym-mix/SKILL.md) | make my rock gym mix | All rock, half with vocals |
+
+Each mix learns your taste from one Suno playlist, `High Energy Gym` or `Rock Gym`,
+and never changes it.
 
 ## What you get
 
-Each run makes one private playlist named `High Energy Gym YYYY-MM-DD`:
+Each run makes one private playlist named after the mix and the date, such as
+`Rock Gym YYYY-MM-DD`:
 
-- 20 new instrumental songs, aimed at 3:30 each, so about 70 minutes
+- 20 new songs, aimed at 3:30 each, so about 70 minutes
 - 16 songs in 8 styles that each fuse two of your songs' styles, such as surf rock with big beat
-- 4 songs in 2 wildcard styles, in genres outside your taste
-- 6 songs in 3 styles featuring an instrument that's new to you, such as hurdy-gurdy
-- No genre used twice
+- 4 songs in 2 wildcard styles you wouldn't expect
 - High energy throughout, in shuffled order
 
-Your taste comes from one place: the songs in your Suno playlist named `High Energy Gym`.
+In the high energy mix, no genre is used twice, and 6 songs in 3 styles feature an
+instrument that's new to you, such as hurdy-gurdy.
 
 ## Requirements
 
 - A Suno plan that includes the `v6` model, Max Mode, and advanced controls
 - The Suno MCP, signed in to your Suno account
-- A Suno playlist named exactly `High Energy Gym`, with songs you like working out to
+- A Suno playlist named exactly `High Energy Gym` or `Rock Gym`, with songs you like
+  working out to
 
 ## Use
 
-Start an agent session in this repo and say:
-
-> make my high energy gym mix
-
-Running it twice in one day won't make a second playlist.
+Start an agent session in this repo and ask for a mix by name. Running the same mix
+twice in one day won't make a second playlist.
 
 ## How it works
 
-1. Reads your `High Energy Gym` playlist to learn what you like.
-2. Pairs up songs from it in different genres and fuses each pair into a new
-   style, for 8 styles, avoiding repeats from recent mixes.
-   Makes up 2 wildcard styles: still high energy with no vocals, but outside your taste.
-   Gives 3 of the fused styles a lead instrument you haven't had before.
-3. Generates the songs. Suno returns 2 similar songs per call, and the skill keeps
+1. Reads the mix's taste playlist to learn what you like.
+2. Pairs up songs from it and fuses each pair into a new style, for 8 styles,
+   avoiding repeats from recent mixes. Makes up 2 wildcard styles.
+3. Writes lyrics for the songs with vocals.
+4. Generates the songs. Suno returns 2 similar songs per call, and the skill keeps
    both. Nothing is checked by ear.
-4. Builds the playlist: the first song of every call, then the second song of every call. Tells you which songs are the wildcards.
+5. Builds the playlist: the first song of every call, then the second song of every
+   call. Tells you which songs are the wildcards.
 
-All of its songs go in a `High Energy Gym` workspace. It never changes your `High Energy Gym` playlist.
+Each mix's songs go in a Suno workspace with the mix's name.
 
 ## Cost
 
@@ -54,13 +61,13 @@ credits.
 
 ## Why 3:30
 
-At 6 minutes, most `v6` songs turned garbled after 4 to 5 minutes. The skill
-doesn't listen to songs, so it can't check for it.
+At 6 minutes, most `v6` songs turned garbled after 4 to 5 minutes. The skills
+don't listen to songs, so they can't check for it.
 
 ## Change it
 
 | To change | Edit |
 |---|---|
-| What future mixes sound like | Your `High Energy Gym` playlist on Suno |
-| Sounds to avoid (wildcards only follow the vocal ones) | Avoid list in [SKILL.md](.agents/skills/high-energy-gym-mix/SKILL.md) |
-| Number of calls, wildcards, new instruments, length, model, Max Mode, names, and minimum credits | Settings in [SKILL.md](.agents/skills/high-energy-gym-mix/SKILL.md) |
+| What a mix sounds like | Its taste playlist on Suno |
+| A mix's sounds to avoid, genres, wildcards, vocals, or names | That mix's `SKILL.md` |
+| Every mix: steps, number of calls and wildcards, length, model, Max Mode, or minimum credits | [gym-mix.md](.agents/gym-mix.md) |
