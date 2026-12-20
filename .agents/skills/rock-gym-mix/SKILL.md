@@ -9,12 +9,12 @@ description: >-
 
 # Rock Gym Mix
 
-Read `.agents/gym-mix.md` in the sunomatic repo and follow its steps, with
+Read `.agents/mix.md` in the sunomatic repo and follow its steps, with
 the settings and rules below.
 
 ## Settings
 
-Edit these to change this mix. The settings every mix shares are in `.agents/gym-mix.md`.
+Edit these to change this mix. The settings every mix shares are in `.agents/mix.md`.
 
 | Setting | Value |
 |---|---|

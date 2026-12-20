@@ -1,10 +1,10 @@
-# Gym mix steps
+# Mix steps
 
-Every gym mix skill follows these steps. The skill's own `SKILL.md` gives that
+Every mix skill follows these steps. The skill's own `SKILL.md` gives that
 mix's settings, genres, wildcards, and Avoid list. Where it differs from these
 steps, the skill wins.
 
-Make one private Suno playlist for today's workout, using the Suno MCP tools.
+Make one private Suno playlist for today using the Suno MCP tools.
 
 Running a mix approves **10 `audio-create` calls** (2 songs each) and up to
 **2 retries** for failed calls, all in Max Mode. Anything beyond that needs the
@@ -68,8 +68,8 @@ genres were used and which styles not to repeat.
 
 ### 3. Pick a genre and write a style for each song
 
-Every song is high energy, unless the mix allows slow songs. There is no warm-up,
-cool-down, or set order.
+Every song is high energy unless the mix allows slow songs. There is no warm-up
+or cool-down.
 
 Make every song except the wildcards a fusion of two taste songs:
 
@@ -85,8 +85,8 @@ arrangement rules below do not apply to them.
 
 If only some of the mix's calls get vocals, pick which ones at random.
 
-Shuffle all the songs, so similar genres and tempos are not back to back. The
-wildcards can go anywhere.
+Use the mix's order if it specifies one. Otherwise shuffle the calls so similar
+genres and tempos are not back to back. Wildcards can go anywhere in the shuffle.
 
 Pick a BPM that suits the fusion, between the two songs' BPMs where possible and
 never below 110 unless the mix allows slow songs. Take sounds and moves, not
@@ -114,7 +114,7 @@ Only for calls with vocals.
 
 ### 5. Generate
 
-Call `audio-create` once per call, one at a time and in the shuffled order, with:
+Call `audio-create` one at a time in the order from step 3, with:
 
 - `style` and `title`
 - `instrumental: true`, or `lyrics` for a call with vocals
